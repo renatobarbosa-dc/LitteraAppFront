@@ -57,11 +57,11 @@ export function Sidebar({
         </Link>
       </div>
 
-      <div className="read-page-button-container">
+      {/* <div className="read-page-button-container">
         <Link className="read-button" to="/escrita">
           <BookOpenText className="book-icon" size={"24px"} /> Escrita Acadêmica
         </Link>
-      </div>
+      </div> */}
 
       <p className="recents">Recentes:</p>
 
