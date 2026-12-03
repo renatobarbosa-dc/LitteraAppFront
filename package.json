@@ -10,11 +10,14 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "@codemirror/view": "^6.43.15",
+    "@uiw/react-codemirror": "^4.25.12",
     "lucide": "^1.8.0",
     "lucide-react": "^1.8.0",
     "react": "^19.2.4",
     "react-dom": "^19.2.4",
     "react-pro-sidebar": "^1.1.0",
+    "react-router-dom": "^7.18.5",
     "react-spinners": "^0.17.0"
   },
   "devDependencies": {
